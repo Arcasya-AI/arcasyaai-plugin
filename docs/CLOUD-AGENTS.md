@@ -1,6 +1,6 @@
 # Cloud Agents
 
-Dated 2026-10-30.
+Dated 2026-12-08.
 
 `mcp.json` uses `type: streamable-http` because that is the Agent Plugins transport. The Cloud Agents API uses `type: http` for the same URL. Do not put `http` in `mcp.json`.
 
