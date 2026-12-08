@@ -1,7 +1,7 @@
 {
   "name": "arcasyaai",
-  "version": "1.1.0",
-  "description": "Grok-powered ArcasyaAI MCP — hosted agents, long-term memory, and social toolkit.",
+  "version": "1.2.0",
+  "description": "Connect Grok to ArcasyaAI. Run agents, search memory, research a question, and read your workspace from the hosted MCP server.",
   "author": {
     "name": "Arcasya AI",
     "email": "info@arcasya.ai"
@@ -15,8 +15,10 @@
     "mcp",
     "agents",
     "memory",
+    "research",
     "social",
     "grok"
   ],
+  "logo": "assets/logo-plate.png",
   "mcpServers": "./mcp.json"
 }
