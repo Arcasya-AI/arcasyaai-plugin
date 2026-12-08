@@ -33,17 +33,9 @@ Teach only the default public grant. These tools are present when the client omi
 
 Content, rules, customize, and the workspace default need the connected person to be an owner or admin. A built-in agent needs `customize_agent` before an edit. Tighten a rule with `agent_rules_update`. Do not loosen one. `delete_agent` only asks a person to approve.
 
-## Only when those scopes were requested
-
-An omitted public grant does not include these. Use them only if the connection asked for the scope.
-
-- `floor:control` — `floor_join`, `floor_post_card`, `floor_show_work`, `floor_wait`. A person decides the card. Do not claim it was approved unless `floor_wait` returns `resolution.action_kind` of `approve`.
-- `workflows:read` and `workflows:run` — list and run a workflow.
-- `memory:graph` — `traverse_memory_graph`.
-
 ## Stay inside the grant
 
-Use the tools on the default grant and the opt-in scopes above.
+Use the tools on the default grant.
 
 Composing a Social Toolkit post and uploading media are on the default grant. Do not claim a post is live on a network, a message was sent, or a payment or delete happened unless a tool result says so.
 

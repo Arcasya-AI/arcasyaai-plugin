@@ -1,11 +1,11 @@
 ---
 name: launchpad-approvals
-description: Read Launchpad approval holds when this connection includes approvals:act. Use when the user asks what is waiting. OAuth may reject a hold. A person approves in Launchpad.
+description: Read Launchpad approval holds when the user asks what is waiting. A person approves in Launchpad.
 ---
 
 # Launchpad approvals
 
-Use this only when the connection opted into `approvals:act`. An omitted public grant does not include it.
+Use this when the user asks what is waiting for a person in Launchpad.
 
 1. Call `list_pending_approvals`.
 2. Report the holds. Do not invent a status.

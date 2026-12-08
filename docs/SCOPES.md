@@ -1,6 +1,6 @@
 # Scopes
 
-Dated 2026-12-08. This is the default public grant for a new OAuth client that omits `scope`. Public metadata advertises this public scope set: the default grant and the opt-in scopes below. If this file and the live server disagree, the server wins.
+Dated 2026-12-08. This is the default public grant for a new OAuth client that omits `scope`. Public discovery lists these 14 scopes. If this file and the live server disagree, the server wins.
 
 Live metadata:
 
@@ -51,14 +51,3 @@ Call a persona with `chat` and `agent`, `ask_<persona>`, or `run_agent` with `@h
 Editing an agent's content, rules, or the workspace default needs the connected person to be an owner or admin. A built-in agent answers that it needs a copy: call `customize_agent`, then edit the copy. `agent_rules_update` can tighten a rule. Loosening a rule stays with a person.
 
 `social:write` is on the default grant, so posting and media upload are available to every connected user.
-
-## Opt-in
-
-A public client must request these. An omitted grant does not include them.
-
-- `approvals:act` — OAuth may reject a hold. It may not approve an action gate, and it may not approve a hold it created. A person approves in Launchpad.
-- `floor:control` — a person still decides Floor cards. Tools: `floor_join`, `floor_post_card`, `floor_show_work`, `floor_wait`.
-- `workflows:read` and `workflows:run` — `list_workflows`, `run_workflow`.
-- `memory:graph` — `traverse_memory_graph`.
-
-Finance and sales scopes stay opt-in the same way. They are not part of the default marketplace grant. Use the scopes on this page.

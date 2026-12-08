@@ -47,4 +47,4 @@ Optional fifth read: `get_agent` with an id from step 1, or `social_list_brands`
 
 ## 5. Stop here
 
-Do not approve a hold, publish a post, send a message, or delete an agent during review. `approvals:act` is opt-in and can only reject. A person approves in Launchpad.
+Do not approve a hold, publish a post, send a message, or delete an agent during review. A person approves in Launchpad.

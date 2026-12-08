@@ -40,13 +40,6 @@
     "social:write",
     "crm:read"
   ],
-  "optInScopes": [
-    "approvals:act",
-    "floor:control",
-    "workflows:read",
-    "workflows:run",
-    "memory:graph"
-  ],
   "publicTools": [
     "chat",
     "ask_<persona>",
@@ -132,5 +125,5 @@
     ],
     "note": "Optional cards. Tools still return text and structured content when the host does not render ui://."
   },
-  "note": "Documentation snapshot dated 2026-12-08. This card lists the public scope set only: publicDefaultScopes plus optInScopes. social:write is in the default grant, so Social Toolkit posting and media upload are available to every connected user. approvals:act is opt-in. An OAuth caller can reject a hold and cannot approve one. A new public client that omits scope receives publicDefaultScopes only. If the live metadata and this snapshot disagree, the hosted files win."
+  "note": "Documentation snapshot dated 2026-12-08. Public discovery lists the 14 default scopes in publicDefaultScopes. social:write is in that grant, so Social Toolkit posting and media upload are available to every connected user. A new public client that omits scope receives those scopes. If the live metadata and this snapshot disagree, the hosted files win."
 }

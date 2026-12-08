@@ -85,7 +85,7 @@ Clients that support MCP OAuth show a connect card. No secrets belong in this re
 
 ### Scopes and tools
 
-A new public OAuth client that omits `scope` receives the default public scopes below. Public metadata advertises that public scope set: this default grant, plus the opt-in scopes later on this page. If this page and the live server disagree, the server wins. The dated list is [docs/SCOPES.md](docs/SCOPES.md).
+A new public OAuth client that omits `scope` receives the 14 default public scopes below. Public discovery lists those scopes. If this page and the live server disagree, the server wins. The dated list is [docs/SCOPES.md](docs/SCOPES.md).
 
 Default public scopes:
 
@@ -105,8 +105,6 @@ Default public scopes:
 | `social:read` | Read social brands, posts, the board, and reports |
 | `social:write` | Social Toolkit posting, and media and video upload |
 | `crm:read` | Read CRM clients, contacts, notes, and issues |
-
-`approvals:act` is not in that default. It is opt-in. An OAuth caller can reject a hold. It cannot approve one. A person approves in Launchpad. See [docs/SCOPES.md](docs/SCOPES.md).
 
 Tools on the default grant:
 
@@ -137,22 +135,11 @@ Posting: `social_generate_variants`, `social_compose_post`, `social_regenerate_v
 
 Media and video upload: `social_media_upload_init`, `social_media_upload_complete`, `social_media_import_url`. `social_media_upload_init` returns a signed upload URL for an MP4, QuickTime, or WebM. `social_media_upload_complete` records that file. `social_media_import_url` fetches a public video URL. Pass the resulting asset when you create or update a post.
 
-#### Opt-in
-
-A public client must request these. An omitted grant does not include them.
-
-- `approvals:act` — OAuth may reject a hold. It may not approve an action gate, and it may not approve a hold it created. A person approves in Launchpad.
-- `floor:control` — a person still decides Floor cards.
-- `workflows:read` and `workflows:run`
-- `memory:graph`
-
-Finance and sales scopes stay opt-in the same way. They are not part of the default marketplace grant. Use the scopes on this page.
-
 ### Advanced: mint an API key
 
 Optional Bearer auth for clients without OAuth. Cursor and Grok Bot connect with OAuth and do not use this setting.
 
-1. Sign in and open [Settings → MCP](https://secure.arcasya.ai/launchpad?settings=mcp). A key created there defaults to the public scopes above. Extra scopes are listed on that page and are opt-in.
+1. Sign in and open [Settings → MCP](https://secure.arcasya.ai/launchpad?settings=mcp). A key created there defaults to the public scopes above.
 2. Grant only the scopes you need.
 3. Store the key in the client’s secret store. Never commit it.
 
